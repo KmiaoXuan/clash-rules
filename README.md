@@ -20,3 +20,16 @@ payload:
 ```
 
 推送到 `main` 分支后，ClashMac 会按 `interval` 自动更新，或在界面中手动刷新规则集立即生效。
+
+## Shadowrocket（小火箭）使用
+
+`shadowrocket/` 目录提供了兼容 Shadowrocket / Surge 的 `.list` 规则和纯分流配置（不含任何节点信息）：
+
+- 配置订阅链接（在 Shadowrocket →「配置」→ 右上角 `+` → 粘贴 URL 下载并启用）：
+  `https://raw.githubusercontent.com/KmiaoXuan/clash-rules/main/shadowrocket/panstar-rules.conf`
+- 对应规则集：
+  - `shadowrocket/direct.list`：微信 / 腾讯及自定义直连规则
+  - `shadowrocket/ai.list`：AI 模型与编程助手规则
+  - `shadowrocket/proxy.list`：自定义海外代理规则
+
+使用步骤：导入自己的节点后，在首页将「全局路由」设置为 **配置（Config）** 即可。

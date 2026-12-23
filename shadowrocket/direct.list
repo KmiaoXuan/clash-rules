@@ -1,0 +1,16 @@
+# 微信 / 腾讯及自定义直连规则（Shadowrocket / Surge list 格式）
+# 注：iOS Shadowrocket 不使用 PROCESS-NAME，这里仅保留域名规则
+
+# 微信与腾讯系域名
+DOMAIN-SUFFIX,weixin.qq.com
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,wechatapp.com
+DOMAIN-SUFFIX,weixin.com
+DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,tencent.cn
