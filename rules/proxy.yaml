@@ -1,0 +1,8 @@
+# 自定义海外代理规则（classical 格式，无需写策略名）
+payload:
+  # 开发者与技术社区
+  - DOMAIN-SUFFIX,stackoverflow.com
+  - DOMAIN-SUFFIX,stackexchange.com
+  - DOMAIN-SUFFIX,npmjs.org
+  - DOMAIN-SUFFIX,pypi.org
+  - DOMAIN-SUFFIX,brew.sh
