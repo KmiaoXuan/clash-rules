@@ -14,3 +14,6 @@ DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,tenpay.com
 DOMAIN-SUFFIX,tencent.com
 DOMAIN-SUFFIX,tencent.cn
+
+# 自定义直连站点
+DOMAIN-SUFFIX,ourbits.club
