@@ -1,8 +1,15 @@
 # 自定义海外代理规则（classical 格式，无需写策略名）
 payload:
-  # Orca 客户端及域名（注：AI 与本地/内网请求会优先命中前面的规则）
+  # Orca 客户端及所有子进程/域名（注：内网与 AI 请求会优先命中前面的规则）
   - PROCESS-NAME,Orca
   - PROCESS-NAME,Orca Helper
+  - PROCESS-NAME,Orca Helper (Renderer)
+  - PROCESS-NAME,Orca Agents
+  - PROCESS-NAME,orca-sidecar
+  - PROCESS-NAME,orca-runtime
+  - PROCESS-NAME,orca-menu-bar
+  - PROCESS-NAME,orca-terminal-host
+  - PROCESS-NAME,orca-provider-exec
   - DOMAIN-SUFFIX,orca.dev
   - DOMAIN-SUFFIX,onorca.dev
 
